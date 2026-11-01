@@ -1,0 +1,62 @@
+.ngo-page .dashboard-container {
+  padding: 30px;
+}
+
+.ngo-page .summary {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.ngo-page .browse-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  background-color: #2e7d32;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.ngo-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ngo-page th,
+.ngo-page td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.ngo-page th {
+  background-color: #f1f8e9;
+}
+
+.ngo-page .available {
+  color: green;
+  font-weight: bold;
+}
+
+.ngo-page .reserved {
+  color: orange;
+  font-weight: bold;
+}
+
+.ngo-page .completed {
+  color: gray;
+  font-weight: bold;
+}
+
+.ngo-page button {
+  padding: 6px 12px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ngo-page button:hover {
+  background-color: #1b5e20;
+}

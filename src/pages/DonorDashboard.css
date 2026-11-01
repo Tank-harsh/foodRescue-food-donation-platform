@@ -1,0 +1,49 @@
+.donor-page .dashboard-container {
+  padding: 30px;
+}
+
+.donor-page .summary {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.donor-page .post-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  background-color: #2e7d32;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.donor-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.donor-page th,
+.donor-page td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.donor-page th {
+  background-color: #f1f8e9;
+}
+
+.donor-page .available {
+  color: green;
+  font-weight: bold;
+}
+
+.donor-page .reserved {
+  color: orange;
+  font-weight: bold;
+}
+
+.donor-page .completed {
+  color: gray;
+  font-weight: bold;
+}

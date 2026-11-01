@@ -1,0 +1,26 @@
+.detail-page .detail-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.detail-page .detail-container h2 {
+  color: #2e7d32;
+}
+
+.detail-page .detail-container button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.detail-page .detail-container button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}

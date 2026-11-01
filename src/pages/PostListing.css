@@ -1,0 +1,40 @@
+.post-page .form-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.post-page .form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-page .form-container label {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.post-page .form-container input,
+.post-page .form-container select {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.post-page .form-container button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.post-page .form-container button:hover {
+  background-color: #1b5e20;
+}

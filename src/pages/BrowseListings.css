@@ -1,0 +1,60 @@
+.browse-page .page-container {
+  padding: 30px;
+}
+
+.browse-page .search-box {
+  padding: 10px;
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.browse-page .listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.browse-page .listing-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #fafafa;
+}
+
+.browse-page .listing-card h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+.browse-page .status {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.browse-page .status.available {
+  color: green;
+}
+
+.browse-page .status.reserved {
+  color: orange;
+}
+
+.browse-page .status.completed {
+  color: gray;
+}
+
+.browse-page .status.expired {
+  color: red;
+}
+
+.browse-page .listing-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: none;
+}
